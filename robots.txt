@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.ibingodtrade.online/sitemap.xml
+
+
